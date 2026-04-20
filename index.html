@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cent20 T0</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, blue, gold, black);
+    padding: 30px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+header p {
+    font-size: 18px;
+}
+
+/* NAV */
+nav {
+    background: #111;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: gold;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1a1a1a;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+    border: 1px solid gold;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* BUTTON */
+.btn {
+    background: gold;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ITN.TECHNOLOGY</h1>
+    <p>Apprentissage - Assistance - Formation</p>
+</header>
+
+<nav>
+    <a href="#">Accueil</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section>
+    <h2>Bienvenue chez Nova.tech</h2>
+    <p>Nous vous accompagnons dans votre évolution avec des services modernes et efficaces à Lomé.</p>
+</section>
+
+<section id="services">
+    <h2>Nos Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Apprentissage</h3>
+            <p>Formations pratiques pour développer vos compétences rapidement.</p>
+        </div>
+
+        <div class="card">
+            <h3>Assistance</h3>
+            <p>Maintenance informatique.</p>
+        </div>
+
+        <div class="card">
+            <h3>Formation</h3>
+            <p>Maintenance informatique, Réseau Informatique & Caméra de surveillance.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Lomé</p>
+    <p>📞 +228 91 43 56 18</p>
+
+    <a class="btn" href="https://wa.me/22891435618">
+        Contactez-nous sur WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Cent20 T0 - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
